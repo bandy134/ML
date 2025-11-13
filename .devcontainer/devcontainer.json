@@ -1,0 +1,35 @@
+{
+  "name": "ML Dev Container",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "workspaceFolder": "/workspace",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        // 🟦 Python 환경
+        "ms-python.python",
+        "ms-python.vscode-pylance",
+
+        // 🟧 Jupyter Notebook
+        "ms-toolsai.jupyter",
+
+        // 🟩 Black Formatter (Python auto format)
+        "ms-python.black-formatter",
+
+        // 🟦 Docker & Container Tools
+        "ms-azuretools.vscode-docker",
+        "ms-vscode-remote.remote-containers",
+        "ms-vscode-remote.vscode-remote-extensionpack",
+
+        // 🟨 Excel Viewer
+        "GrapeCity.gc-excelviewer",
+
+        // 🟪 Prettier (문서/JS/JSON 포매터)
+        "esbenp.prettier-vscode"
+      ]
+    }
+  }
+}
